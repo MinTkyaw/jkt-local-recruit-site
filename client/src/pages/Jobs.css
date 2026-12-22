@@ -1,0 +1,206 @@
+.jobs-page {
+	padding: 40px;
+}
+
+.jobs-page h1 {
+	text-align: center;
+	margin-bottom: 30px;
+}
+
+.jobs-container {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 20px;
+}
+
+.job-card {
+	border: 1px solid #ddd;
+	padding: 20px;
+	border-radius: 12px;
+	background: white;
+}
+
+.job-card h2 {
+	margin-bottom: 15px;
+}
+
+.job-card button {
+	background: transparent;
+	color: #16a34a;
+	border: 1px solid #16a34a;
+	padding: 10px 20px;
+	border-radius: 8px;
+	cursor: pointer;
+	transition: all 0.2s ease;
+}
+
+.job-card button:hover {
+	background: #16a34a;
+	color: #ffffff;
+}
+
+.highlighted-job-card {
+	border: 2px solid #16a34a !important;
+	box-shadow:
+		0 0 0 4px rgba(22, 163, 74, 0.35),
+		0 12px 28px -4px rgba(22, 163, 74, 0.25) !important;
+	transition: all 0.4s ease;
+}
+
+/* Simple Filter Buttons Pattern */
+.btn-filter-active {
+	background-color: #16a34a !important;
+	color: #ffffff !important;
+	border: 1px solid #16a34a !important;
+	border-radius: 8px !important;
+	font-weight: 600 !important;
+	cursor: pointer;
+	transition: all 0.2s ease;
+}
+
+.btn-filter-active:hover {
+	background-color: #15803d !important;
+	border-color: #15803d !important;
+}
+
+.btn-filter-default {
+	background-color: #ffffff !important;
+	color: #334155 !important;
+	border: 1px solid #e2e8f0 !important;
+	border-radius: 8px !important;
+	font-weight: 500 !important;
+	cursor: pointer;
+	transition: all 0.2s ease;
+}
+
+.btn-filter-default:hover,
+.btn-filter-default.filter-btn-open {
+	background-color: #ffffff !important;
+	border-color: var(--color-primary-base, #16a34a) !important;
+	color: var(--color-primary-base, #16a34a) !important;
+}
+
+.btn-filter-default:hover svg,
+.btn-filter-default.filter-btn-open svg {
+	color: var(--color-primary-base, #16a34a) !important;
+}
+
+.filter-chevron {
+	transition:
+		transform 200ms ease,
+		color 200ms ease;
+}
+
+.filter-chevron-open {
+	transform: rotate(180deg);
+}
+
+.filter-dropdown-item {
+	display: block;
+	width: 100%;
+	text-align: left;
+	padding: 8px 10px;
+	border-radius: 6px;
+	font-size: 0.875rem;
+	font-weight: 500;
+	color: #334155;
+	background-color: transparent;
+	transition:
+		background-color 150ms ease,
+		color 150ms ease;
+	cursor: pointer;
+}
+
+.filter-dropdown-item:hover {
+	background-color: var(--color-primary-light-bg, #dcfce7);
+	color: var(--color-primary-base, #16a34a);
+	font-weight: 600;
+}
+
+.filter-dropdown-item-active {
+	background-color: var(--color-primary-light-bg, #dcfce7);
+	color: var(--color-primary-hover, #15803d);
+	font-weight: 600;
+}
+
+/* Simple Badge Pattern */
+.badge-simple {
+	background-color: #f1f5f9 !important;
+	color: #334155 !important;
+	border: 1px solid #e2e8f0 !important;
+	border-radius: 6px !important;
+	font-weight: 500 !important;
+	text-transform: none !important;
+}
+
+/* Search Scope Dropdown Button ("All") */
+.search-scope-btn {
+	font-weight: 600 !important;
+	color: #334155 !important;
+	background-color: transparent !important;
+	font-size: 0.85rem !important;
+	white-space: nowrap !important;
+	border-radius: 6px !important;
+	transition: color 0.2s ease !important;
+}
+
+.search-scope-btn .search-scope-chevron {
+	color: #64748b;
+	transition: transform 200ms ease, color 0.2s ease;
+}
+
+.search-scope-chevron-open {
+	transform: rotate(180deg);
+}
+
+.search-scope-btn:hover,
+.search-scope-btn.search-scope-btn-open {
+	background-color: transparent !important;
+	color: var(--color-primary-base, #16a34a) !important;
+}
+
+.search-scope-btn:hover .search-scope-chevron,
+.search-scope-btn:hover svg,
+.search-scope-btn.search-scope-btn-open .search-scope-chevron,
+.search-scope-btn.search-scope-btn-open svg {
+	color: var(--color-primary-base, #16a34a) !important;
+}
+
+/* Search Action Button */
+.btn-search-action {
+	background-color: #16a34a !important;
+	color: #ffffff !important;
+	border: none !important;
+	transition: background-color 0.2s ease !important;
+}
+
+.btn-search-action:hover {
+	background-color: #15803d !important;
+}
+
+/* Hero Badge */
+.badge-hero-green {
+	background-color: #16a34a !important;
+	color: #ffffff !important;
+	font-weight: 700 !important;
+}
+
+/* Applied Filter Chips & Clear All */
+.filter-chip-badge {
+	height: 32px !important;
+	padding: 0 12px !important;
+	font-size: 0.8125rem !important;
+}
+
+.clear-all-btn {
+	background-color: transparent !important;
+	color: #475569 !important;
+	font-weight: 600 !important;
+	padding: 0 8px !important;
+	transition: color 0.2s ease !important;
+}
+
+.clear-all-btn:hover {
+	background-color: transparent !important;
+	color: var(--color-primary-base, #16a34a) !important;
+}

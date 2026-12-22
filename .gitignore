@@ -1,0 +1,9 @@
+#node_modules files in root, server & client directories
+node_modules/
+
+server/node_modules/
+
+client/node_modules/
+
+.env
+

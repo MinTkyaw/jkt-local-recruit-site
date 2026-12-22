@@ -1,0 +1,56 @@
+.exploreLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  color: var(--color-primary-base, #16a34a);
+  text-decoration: none !important;
+  cursor: pointer;
+}
+
+.exploreChevrons {
+  display: inline-flex;
+  align-items: center;
+}
+
+.exploreChevron {
+  flex-shrink: 0;
+  transition:
+    opacity 0.22s ease,
+    max-width 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+    margin-left 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.exploreChevron1 {
+  opacity: 1;
+  max-width: 15px;
+}
+
+.exploreChevron2,
+.exploreChevron3 {
+  opacity: 0;
+  max-width: 0;
+  margin-left: 0;
+  overflow: hidden;
+  transform: translateX(-4px);
+}
+
+.exploreLink:hover .exploreChevron1 {
+  transform: translateX(1px);
+}
+
+.exploreLink:hover .exploreChevron2 {
+  opacity: 1;
+  max-width: 15px;
+  margin-left: -7px;
+  transform: translateX(0);
+  transition-delay: 50ms;
+}
+
+.exploreLink:hover .exploreChevron3 {
+  opacity: 1;
+  max-width: 15px;
+  margin-left: -7px;
+  transform: translateX(0);
+  transition-delay: 110ms;
+}

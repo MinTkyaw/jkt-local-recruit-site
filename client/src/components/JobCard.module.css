@@ -1,0 +1,148 @@
+.jobCard {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0 !important;
+  border-radius: 16px !important;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+  transition: transform 200ms ease, box-shadow 200ms ease, border-color 200ms ease;
+}
+
+.jobCard:hover {
+  transform: translateY(-4px);
+  border-color: #cbd5e1 !important;
+  box-shadow: 0 12px 24px -6px rgba(15, 23, 42, 0.08);
+}
+
+.jobCardHighlighted {
+  border-color: var(--color-primary-base, #16a34a) !important;
+}
+
+.jobTitle {
+  color: #0f172a;
+  font-weight: 700;
+  line-height: 1.25;
+  word-break: break-word;
+  overflow-wrap: break-word;
+  transition: color 200ms ease;
+}
+
+.jobCard:hover .jobTitle {
+  color: var(--color-primary-base, #16a34a);
+}
+
+.companyName {
+  color: var(--color-primary-base, #16a34a);
+  font-weight: 600;
+  word-break: break-word;
+}
+
+.typeBadge {
+  background-color: #f1f5f9 !important;
+  color: #334155 !important;
+  border: 1px solid #e2e8f0 !important;
+  text-transform: none !important;
+  font-weight: 500 !important;
+  font-size: 0.8125rem !important;
+  height: 26px !important;
+  padding: 0 10px !important;
+}
+
+.sectionDivider {
+  border-top: 1px solid #f1f5f9;
+  margin: 1rem 0;
+}
+
+.detailIcon {
+  color: #475569;
+  flex-shrink: 0;
+}
+
+.detailLabel {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #94a3b8;
+  line-height: 1.3;
+}
+
+.detailValue {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #0f172a;
+  line-height: 1.4;
+}
+
+.ctaButton {
+  background-color: var(--color-primary-base, #16a34a) !important;
+  color: #ffffff !important;
+  border: none !important;
+  border-radius: 10px !important;
+  height: 44px !important;
+  font-weight: 700 !important;
+  font-size: 0.9rem !important;
+  transition: background-color 180ms ease !important;
+}
+
+.ctaButton:hover {
+  background-color: var(--color-primary-hover, #15803d) !important;
+}
+
+.viewJobBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  text-decoration: none !important;
+  cursor: pointer;
+}
+
+.viewJobChevrons {
+  display: inline-flex;
+  align-items: center;
+}
+
+.viewJobChevron {
+  flex-shrink: 0;
+  transition:
+    opacity 0.22s ease,
+    max-width 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+    margin-left 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.viewJobChevron1 {
+  opacity: 1;
+  max-width: 15px;
+}
+
+.viewJobChevron2,
+.viewJobChevron3 {
+  opacity: 0;
+  max-width: 0;
+  margin-left: 0;
+  overflow: hidden;
+  transform: translateX(-4px);
+}
+
+.viewJobBtn:hover .viewJobChevron1,
+.jobCard:hover .viewJobChevron1 {
+  transform: translateX(1px);
+}
+
+.viewJobBtn:hover .viewJobChevron2,
+.jobCard:hover .viewJobChevron2 {
+  opacity: 1;
+  max-width: 15px;
+  margin-left: -7px;
+  transform: translateX(0);
+  transition-delay: 50ms;
+}
+
+.viewJobBtn:hover .viewJobChevron3,
+.jobCard:hover .viewJobChevron3 {
+  opacity: 1;
+  max-width: 15px;
+  margin-left: -7px;
+  transform: translateX(0);
+  transition-delay: 110ms;
+}

@@ -1,0 +1,99 @@
+.aboutCompanyCard {
+  transition: color 0.2s ease;
+}
+
+.aboutCompanyName {
+  color: var(--color-primary-base, #16a34a);
+  font-weight: 600;
+}
+
+.viewCompanyBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  color: var(--color-primary-base, #16a34a);
+  cursor: pointer;
+}
+
+.viewCompanyChevrons {
+  display: inline-flex;
+  align-items: center;
+}
+
+.viewCompanyChevron {
+  flex-shrink: 0;
+  transition:
+    opacity 0.22s ease,
+    max-width 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+    margin-left 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.viewCompanyChevron1 {
+  opacity: 1;
+  max-width: 15px;
+}
+
+.viewCompanyChevron2,
+.viewCompanyChevron3 {
+  opacity: 0;
+  max-width: 0;
+  margin-left: 0;
+  overflow: hidden;
+  transform: translateX(-4px);
+}
+
+.viewCompanyBtn:hover .viewCompanyChevron1 {
+  transform: translateX(1px);
+}
+
+.viewCompanyBtn:hover .viewCompanyChevron2 {
+  opacity: 1;
+  max-width: 15px;
+  margin-left: -7px;
+  transform: translateX(0);
+  transition-delay: 50ms;
+}
+
+.viewCompanyBtn:hover .viewCompanyChevron3 {
+  opacity: 1;
+  max-width: 15px;
+  margin-left: -7px;
+  transform: translateX(0);
+  transition-delay: 110ms;
+}
+
+.skillsTable {
+  border-collapse: separate;
+  border-spacing: 0;
+  width: 100%;
+}
+
+.skillsTable thead tr th {
+  background-color: var(--color-primary-base, #16a34a);
+  color: #ffffff;
+  font-weight: 700;
+  border-bottom: none;
+  padding: 12px 16px;
+}
+
+.skillsTable thead tr th:first-child {
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+}
+
+.skillsTable thead tr th:last-child {
+  border-top-right-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+
+.skillsTable tbody tr td {
+  background-color: transparent;
+  border-bottom: 1px solid #e2e8f0;
+  padding: 12px 16px;
+  transition: background-color 150ms ease;
+}
+
+.skillsTable tbody tr:hover td {
+  background-color: var(--color-primary-light-bg, #dcfce7);
+}
